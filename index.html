@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NLS Xpress</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fafb;
+color:#222;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+background:linear-gradient(135deg,#ffffff,#eef8f1);
+}
+
+.logo{
+width:220px;
+max-width:90%;
+margin-bottom:20px;
+}
+
+.tagline{
+font-size:18px;
+color:#666;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:50px;
+font-weight:800;
+line-height:1.1;
+}
+
+.green{
+color:#00a651;
+}
+
+.pakistan{
+font-style:italic;
+color:#00a651;
+}
+
+.plane{
+font-size:90px;
+margin:30px 0;
+}
+
+.features{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.feature{
+background:#fff;
+padding:12px 20px;
+border-radius:50px;
+font-weight:600;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.services{
+padding:60px 20px;
+}
+
+.services h2{
+text-align:center;
+margin-bottom:30px;
+font-size:36px;
+}
+
+.grid{
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card i{
+font-size:42px;
+color:#00a651;
+margin-bottom:15px;
+}
+
+.card h3{
+font-size:20px;
+}
+
+.social{
+padding:60px 20px;
+max-width:900px;
+margin:auto;
+}
+
+.social h2{
+text-align:center;
+margin-bottom:30px;
+font-size:36px;
+}
+
+.social-btn{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 25px;
+background:white;
+border-radius:18px;
+margin-bottom:15px;
+text-decoration:none;
+color:#222;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.social-btn:hover{
+transform:translateY(-4px);
+}
+
+.left{
+display:flex;
+align-items:center;
+gap:15px;
+font-weight:600;
+}
+
+.left i{
+font-size:28px;
+}
+
+.facebook{
+color:#1877f2;
+}
+
+.tiktok{
+color:#000;
+}
+
+.linkedin{
+color:#0a66c2;
+}
+
+.instagram{
+color:#e1306c;
+}
+
+.whatsapp{
+display:block;
+background:#00a651;
+color:white;
+text-decoration:none;
+text-align:center;
+padding:18px;
+border-radius:18px;
+font-size:20px;
+font-weight:700;
+margin-top:20px;
+}
+
+.support{
+padding:70px 20px;
+background:white;
+text-align:center;
+}
+
+.support-title{
+font-size:42px;
+font-weight:800;
+margin-bottom:15px;
+}
+
+.support-subtitle{
+font-size:18px;
+color:#666;
+max-width:700px;
+margin:auto;
+margin-bottom:35px;
+}
+
+.follow-buttons{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-bottom:40px;
+}
+
+.follow-btn{
+background:white;
+padding:16px 28px;
+border-radius:16px;
+text-decoration:none;
+color:#222;
+font-weight:600;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.follow-btn:hover{
+transform:translateY(-5px);
+}
+
+.share-box{
+max-width:850px;
+margin:auto;
+background:#f7faf8;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+
+.share-box h3{
+color:#00a651;
+font-size:28px;
+margin-bottom:15px;
+}
+
+.share-box p{
+line-height:1.8;
+color:#555;
+font-size:17px;
+}
+
+footer{
+background:#00a651;
+color:white;
+padding:20px;
+text-align:center;
+font-weight:600;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:36px;
+}
+
+.services h2,
+.social h2,
+.support-title{
+font-size:28px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<img src="logo-removebg-preview (1).png" class="logo">
+
+<p class="tagline">
+Global Import & Logistics Solutions
+</p>
+
+<h1>
+IMPORT SERVICES<br>
+FROM ANYWHERE<br>
+<span class="green">GLOBALLY</span><br>
+<span class="pakistan">to Pakistan 🇵🇰</span>
+</h1>
+
+<div class="plane">✈️</div>
+
+<div class="features">
+<div class="feature">⚡ Fast</div>
+<div class="feature">🤝 Reliable</div>
+<div class="feature">🔒 Secure</div>
+<div class="feature">🌍 Global</div>
+</div>
+
+</section>
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa-solid fa-plane"></i>
+<h3>Air Freight</h3>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-box"></i>
+<h3>Courier Service</h3>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-file-circle-check"></i>
+<h3>Customs Clearance</h3>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-globe"></i>
+<h3>Global Sourcing</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="social">
+
+<h2>Connect With Us</h2>
+
+<a class="social-btn"
+href="https://www.facebook.com/nlsxpress"
+target="_blank">
+
+<div class="left">
+<i class="fab fa-facebook facebook"></i>
+Facebook
+</div>
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+<a class="social-btn"
+href="https://tiktok.com/@nlsxpress"
+target="_blank">
+
+<div class="left">
+<i class="fab fa-tiktok tiktok"></i>
+TikTok
+</div>
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+<a class="social-btn"
+href="https://www.linkedin.com/company/nlsxpress/"
+target="_blank">
+
+<div class="left">
+<i class="fab fa-linkedin linkedin"></i>
+LinkedIn
+</div>
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+<a class="social-btn"
+href="https://www.instagram.com/nlsxpress"
+target="_blank">
+
+<div class="left">
+<i class="fab fa-instagram instagram"></i>
+Instagram
+</div>
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+<a class="whatsapp" href="#">
+📦 GET SHIPPING QUOTE
+</a>
+
+</section>
+
+<section class="support">
+
+<h2 class="support-title">
+🚀 LIKE • FOLLOW • SHARE
+</h2>
+
+<p class="support-subtitle">
+Stay connected with NLS Xpress for import offers,
+shipping updates and logistics solutions.
+</p>
+
+<div class="follow-buttons">
+
+<a href="https://www.facebook.com/nlsxpress"
+target="_blank"
+class="follow-btn">
+👍 Like Facebook
+</a>
+
+<a href="https://tiktok.com/@nlsxpress"
+target="_blank"
+class="follow-btn">
+🎵 Follow TikTok
+</a>
+
+<a href="https://www.linkedin.com/company/nlsxpress/"
+target="_blank"
+class="follow-btn">
+💼 Follow LinkedIn
+</a>
+
+<a href="https://www.instagram.com/nlsxpress"
+target="_blank"
+class="follow-btn">
+📸 Follow Instagram
+</a>
+
+</div>
+
+<div class="share-box">
+
+<h3>🤝 Share With Friends</h3>
+
+<p>
+Share our page with your friends, family, colleagues and business contacts who need reliable import, courier and logistics services.
+Every like, follow and share helps NLS Xpress reach more customers worldwide.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+🌍 CONNECTING PAKISTAN TO THE WORLD
+</footer>
+
+</body>
+</html>
